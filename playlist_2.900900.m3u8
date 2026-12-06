@@ -1,4 +1,510 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/jerome67210-dot/EPGS_LACOSTE_UPLOAD_AUTO/main/epg_2.900900.xml.gz" x-tvg-url="https://raw.githubusercontent.com/jerome67210-dot/EPGS_LACOSTE_UPLOAD_AUTO/main/epg_2.900900.xml.gz"
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="|FR| TF1 FHD" tvg-logo="http://logott.firstcloud.me/logo/9291.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TF1 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12864.ts
+#EXTINF:-1 tvg-id="France2.fr" tvg-name="|FR| FRANCE 2 FHD" tvg-logo="http://logott.firstcloud.me/logo/9286.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| FRANCE 2 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12859.ts
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="|FR| FRANCE 3 FHD" tvg-logo="http://logott.firstcloud.me/logo/9287.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| FRANCE 3 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12860.ts
+#EXTINF:-1 tvg-id="France4.fr" tvg-name="|FR| FRANCE 4 FHD" tvg-logo="http://logott.firstcloud.me/logo/9288.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| FRANCE 4 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12861.ts
+#EXTINF:-1 tvg-id="France5.fr" tvg-name="|FR| FRANCE 5 FHD" tvg-logo="http://logott.firstcloud.me/logo/9361.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| FRANCE 5 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12934.ts
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="|FR| M6 FHD" tvg-logo="http://logott.firstcloud.me/logo/9292.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| M6 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12865.ts
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="|FR| W9 FHD" tvg-logo="http://logott.firstcloud.me/logo/1212.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| W9 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4785.ts
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="|FR| 6TER FHD" tvg-logo="http://logott.firstcloud.me/logo/10463.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| 6TER FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14036.ts
+#EXTINF:-1 tvg-id="TMC.fr" tvg-name="|FR| TMC FHD" tvg-logo="http://logott.firstcloud.me/logo/10462.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TMC FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14035.ts
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="|FR| TFX FHD" tvg-logo="http://logott.firstcloud.me/logo/9903.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TFX FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13476.ts
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="|FR| TF1 SERIES FILMS FHD" tvg-logo="http://logott.firstcloud.me/logo/1219.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TF1 SERIES FILMS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4792.ts
+#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="|FR| COMEDIE+ FHD" tvg-logo="http://logott.firstcloud.me/logo/10464.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| COMEDIE+ FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14037.ts
+#EXTINF:-1 tvg-id="RTL9.fr" tvg-name="|FR| RTL9 FHD" tvg-logo="http://logott.firstcloud.me/logo/10782.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| RTL9 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14355.ts
+#EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="|FR| PARIS PREMIERE FHD" tvg-logo="http://logott.firstcloud.me/logo/19173.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| PARIS PREMIERE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22746.ts
+#EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="|FR| RMC STORY FHD" tvg-logo="http://logott.firstcloud.me/logo/18502.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| RMC STORY FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22075.ts
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-name="|FR| RMC LIFE FHD" tvg-logo="http://logott.firstcloud.me/logo/18501.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| RMC LIFE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22074.ts
+#EXTINF:-1 tvg-id="Action.fr" tvg-name="|FR| ACTION FHD" tvg-logo="http://logott.firstcloud.me/logo/9290.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| ACTION FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12863.ts
+#EXTINF:-1 tvg-id="TCM.fr" tvg-name="|FR| TCM CINEMA FHD" tvg-logo="http://logott.firstcloud.me/logo/10781.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TCM CINEMA FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14354.ts
+#EXTINF:-1 tvg-id="SciFi.fr" tvg-name="|FR| SYFY FHD" tvg-logo="http://logott.firstcloud.me/logo/9389.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| SYFY FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12962.ts
+#EXTINF:-1 tvg-id="Warnertv.fr" tvg-name="|FR| WARNER TV FHD" tvg-logo="http://logott.firstcloud.me/logo/22305.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| WARNER TV FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25878.ts
+#EXTINF:-1 tvg-id="PolarPlus.fr" tvg-name="|FR| POLAR+ FHD" tvg-logo="http://logott.firstcloud.me/logo/22200.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| POLAR+ FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25773.ts
+#EXTINF:-1 tvg-id="SerieClub.fr" tvg-name="|FR| SERIE CLUB FHD" tvg-logo="http://logott.firstcloud.me/logo/18443.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| SERIE CLUB FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22016.ts
+#EXTINF:-1 tvg-id="13Rue.fr" tvg-name="|FR| 13EME RUE FHD" tvg-logo="http://logott.firstcloud.me/logo/9388.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| 13EME RUE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12961.ts
+#EXTINF:-1 tvg-id="TVBreizh.fr" tvg-name="|FR| TV BREIZH FHD" tvg-logo="http://logott.firstcloud.me/logo/10707.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TV BREIZH FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14280.ts
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="|FR| AB1 FHD" tvg-logo="http://logott.firstcloud.me/logo/9679.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| AB1 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13252.ts
+#EXTINF:-1 tvg-id="FranceTVSeries.fr" tvg-name="|FR| FRANCE TV SERIES FHD" tvg-logo="http://logott.firstcloud.me/logo/55589.png" group-title="FRANCE FHD",|FR| FRANCE TV SERIES FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1145639.ts
+#EXTINF:-1 tvg-id="Studio_Comedy.fr" tvg-name="|FR| STUDIO COMEDY FHD" tvg-logo="http://logott.firstcloud.me/logo/54714.png" catchup="xc" catchup-days="1" group-title="FRANCE FHD",|FR| STUDIO COMEDY FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1097059.ts
+#EXTINF:-1 tvg-id="Studio_Crime.fr" tvg-name="|FR| STUDIO CRIME FHD" tvg-logo="http://logott.firstcloud.me/logo/54713.png" catchup="xc" catchup-days="1" group-title="FRANCE FHD",|FR| STUDIO CRIME FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105411.ts
+#EXTINF:-1 tvg-id="RTSUn.ch" tvg-name="|FR| RTS UN FHD" tvg-logo="http://logott.firstcloud.me/logo/10518.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| RTS UN FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14091.ts
+#EXTINF:-1 tvg-id="RTSDeux.ch" tvg-name="|FR| RTS DEUX FHD" tvg-logo="http://logott.firstcloud.me/logo/10519.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| RTS DEUX FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14092.ts
+#EXTINF:-1 tvg-id="T18.fr" tvg-name="|FR| T18 FHD" tvg-logo="http://logott.firstcloud.me/logo/10461.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| T18 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14034.ts
+#EXTINF:-1 tvg-id="NOVO19.fr" tvg-name="|FR| NOVO19 FHD" tvg-logo="http://logott.firstcloud.me/logo/57399.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| NOVO19 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1242679.ts
+#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-name="|FR| NOVELAS TV FHD" tvg-logo="http://logott.firstcloud.me/logo/22308.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| NOVELAS TV FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25881.ts
+#EXTINF:-1 tvg-id="Teva.fr" tvg-name="|FR| TEVA FHD" tvg-logo="http://logott.firstcloud.me/logo/22201.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TEVA FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25774.ts
+#EXTINF:-1 tvg-id="AB3.be" tvg-name="|FR| AB3 FHD" tvg-logo="http://logott.firstcloud.me/logo/18503.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| AB3 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22076.ts
+#EXTINF:-1 tvg-id="carac1.ch" tvg-name="|FR| CARAC 1 FHD" tvg-logo="http://logott.firstcloud.me/logo/21864.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| CARAC 1 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25437.ts
+#EXTINF:-1 tvg-id="TV5Monde.fr" tvg-name="|FR| TV5 MONDE FHD" tvg-logo="http://logott.firstcloud.me/logo/22313.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TV5 MONDE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25886.ts
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="|FR| TV5 MONDE EUROPE FHD" tvg-logo="http://logott.firstcloud.me/logo/55866.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| TV5 MONDE EUROPE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1164497.ts
+#EXTINF:-1 tvg-id="ARTE.fr" tvg-name="|FR| ARTE FHD" tvg-logo="http://logott.firstcloud.me/logo/18485.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| ARTE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22058.ts
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="|FR| CSTAR FHD" tvg-logo="http://logott.firstcloud.me/logo/9294.png" catchup="xc" catchup-days="7" group-title="FRANCE FHD",|FR| CSTAR FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12867.ts
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="|FR| TF1 HD" tvg-logo="http://logott.firstcloud.me/logo/1167.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TF1 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/6421.ts
+#EXTINF:-1 tvg-id="France2.fr" tvg-name="|FR| FRANCE 2 HD" tvg-logo="http://logott.firstcloud.me/logo/7140.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| FRANCE 2 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13113.ts
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="|FR| FRANCE 3 HD" tvg-logo="http://logott.firstcloud.me/logo/1169.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| FRANCE 3 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13114.ts
+#EXTINF:-1 tvg-id="France4.fr" tvg-name="|FR| FRANCE 4 HD" tvg-logo="http://logott.firstcloud.me/logo/1216.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| FRANCE 4 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/18830.ts
+#EXTINF:-1 tvg-id="France5.fr" tvg-name="|FR| FRANCE 5 HD" tvg-logo="http://logott.firstcloud.me/logo/1170.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| FRANCE 5 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13115.ts
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="|FR| M6 HD" tvg-logo="http://logott.firstcloud.me/logo/1171.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| M6 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/6425.ts
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="|FR| W9 HD" tvg-logo="http://logott.firstcloud.me/logo/5156.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| W9 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13117.ts
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="|FR| 6TER HD" tvg-logo="http://logott.firstcloud.me/logo/1220.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| 6TER HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8734.ts
+#EXTINF:-1 tvg-id="TMC.fr" tvg-name="|FR| TMC HD" tvg-logo="http://logott.firstcloud.me/logo/1213.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TMC HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8730.ts
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="|FR| TFX HD" tvg-logo="http://logott.firstcloud.me/logo/1214.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TFX HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8731.ts
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="|FR| TF1 SERIES FILMS HD" tvg-logo="http://logott.firstcloud.me/logo/5160.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TF1 SERIES FILMS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14279.ts
+#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="|FR| COMEDIE+ HD" tvg-logo="http://logott.firstcloud.me/logo/1193.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| COMEDIE+ HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8723.ts
+#EXTINF:-1 tvg-id="RTL9.fr" tvg-name="|FR| RTL9 HD" tvg-logo="http://logott.firstcloud.me/logo/9328.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| RTL9 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4782.ts
+#EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="|FR| PARIS PREMIERE HD" tvg-logo="http://logott.firstcloud.me/logo/1208.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| PARIS PREMIERE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8727.ts
+#EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="|FR| RMC STORY HD" tvg-logo="http://logott.firstcloud.me/logo/1221.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| RMC STORY HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14266.ts
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-name="|FR| RMC LIFE HD" tvg-logo="http://logott.firstcloud.me/logo/1222.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| RMC LIFE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4795.ts
+#EXTINF:-1 tvg-id="Action.fr" tvg-name="|FR| ACTION HD" tvg-logo="http://logott.firstcloud.me/logo/2281.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| ACTION HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11548.ts
+#EXTINF:-1 tvg-id="TCM.fr" tvg-name="|FR| TCM CINEMA HD" tvg-logo="http://logott.firstcloud.me/logo/9382.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TCM CINEMA HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12955.ts
+#EXTINF:-1 tvg-id="SciFi.fr" tvg-name="|FR| SYFY HD" tvg-logo="http://logott.firstcloud.me/logo/1195.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| SYFY HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8725.ts
+#EXTINF:-1 tvg-id="Warnertv.fr" tvg-name="|FR| WARNER TV HD" tvg-logo="http://logott.firstcloud.me/logo/21895.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| WARNER TV HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25469.ts
+#EXTINF:-1 tvg-id="PolarPlus.fr" tvg-name="|FR| POLAR+ HD" tvg-logo="http://logott.firstcloud.me/logo/21893.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| POLAR+ HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25467.ts
+#EXTINF:-1 tvg-id="SerieClub.fr" tvg-name="|FR| SERIE CLUB HD" tvg-logo="http://logott.firstcloud.me/logo/1196.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| SERIE CLUB HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/27868.ts
+#EXTINF:-1 tvg-id="13Rue.fr" tvg-name="|FR| 13EME RUE HD" tvg-logo="http://logott.firstcloud.me/logo/1194.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| 13EME RUE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8724.ts
+#EXTINF:-1 tvg-id="TVBreizh.fr" tvg-name="|FR| TV BREIZH HD" tvg-logo="http://logott.firstcloud.me/logo/3267.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TV BREIZH HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11829.ts
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="|FR| AB1 HD" tvg-logo="http://logott.firstcloud.me/logo/1205.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| AB1 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11822.ts
+#EXTINF:-1 tvg-id="FranceTVSeries.fr" tvg-name="|FR| FRANCE TV SERIES HD" tvg-logo="http://logott.firstcloud.me/logo/55588.png" group-title="FRANCE HD",|FR| FRANCE TV SERIES HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1145638.ts
+#EXTINF:-1 tvg-id="Studio_Comedy.fr" tvg-name="|FR| STUDIO COMEDY HD" tvg-logo="http://logott.firstcloud.me/logo/54714.png" catchup="xc" catchup-days="1" group-title="FRANCE HD",|FR| STUDIO COMEDY HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105410.ts
+#EXTINF:-1 tvg-id="Studio_Crime.fr" tvg-name="|FR| STUDIO CRIME HD" tvg-logo="http://logott.firstcloud.me/logo/54713.png" catchup="xc" catchup-days="1" group-title="FRANCE HD",|FR| STUDIO CRIME HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105412.ts
+#EXTINF:-1 tvg-id="RTSUn.ch" tvg-name="|FR| RTS UN HD" tvg-logo="http://logott.firstcloud.me/logo/2263.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| RTS UN HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12938.ts
+#EXTINF:-1 tvg-id="RTSDeux.ch" tvg-name="|FR| RTS DEUX HD" tvg-logo="http://logott.firstcloud.me/logo/2264.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| RTS DEUX HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12939.ts
+#EXTINF:-1 tvg-id="T18.fr" tvg-name="|FR| T18 HD" tvg-logo="http://logott.firstcloud.me/logo/1211.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| T18 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8728.ts
+#EXTINF:-1 tvg-id="NOVO19.fr" tvg-name="|FR| NOVO19 HD" tvg-logo="http://logott.firstcloud.me/logo/57398.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| NOVO19 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1242678.ts
+#EXTINF:-1 tvg-id="molotov_frquencenovelas" tvg-name="|FR| NOVELAS TV HD" tvg-logo="http://logott.firstcloud.me/logo/21897.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| NOVELAS TV HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25470.ts
+#EXTINF:-1 tvg-id="Teva.fr" tvg-name="|FR| TEVA HD" tvg-logo="http://logott.firstcloud.me/logo/1207.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TEVA HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12407.ts
+#EXTINF:-1 tvg-id="AB3.be" tvg-name="|FR| AB3 HD" tvg-logo="http://logott.firstcloud.me/logo/ab-3.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| AB3 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11826.ts
+#EXTINF:-1 tvg-id="carac1.ch" tvg-name="|FR| CARAC 1 HD" tvg-logo="http://logott.firstcloud.me/logo/10013.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| CARAC 1 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13586.ts
+#EXTINF:-1 tvg-id="TV5Monde.fr" tvg-name="|FR| TV5 MONDE HD" tvg-logo="http://logott.firstcloud.me/logo/1223.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TV5 MONDE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4796.ts
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="|FR| TV5 MONDE EUROPE HD" tvg-logo="http://logott.firstcloud.me/logo/55865.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| TV5 MONDE EUROPE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1164496.ts
+#EXTINF:-1 tvg-id="ARTE.fr" tvg-name="|FR| ARTE HD" tvg-logo="http://logott.firstcloud.me/logo/1172.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| ARTE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25436.ts
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="|FR| CSTAR HD" tvg-logo="http://logott.firstcloud.me/logo/1217.png" catchup="xc" catchup-days="7" group-title="FRANCE HD",|FR| CSTAR HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8732.ts
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="|FR| TF1 SD" tvg-logo="http://logott.firstcloud.me/logo/2848.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TF1 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/553596.ts
+#EXTINF:-1 tvg-id="France2.fr" tvg-name="|FR| FRANCE 2 SD" tvg-logo="http://logott.firstcloud.me/logo/9540.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| FRANCE 2 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/554511.ts
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="|FR| FRANCE 3 SD" tvg-logo="http://logott.firstcloud.me/logo/9541.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| FRANCE 3 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/554512.ts
+#EXTINF:-1 tvg-id="France4.fr" tvg-name="|FR| FRANCE 4 SD" tvg-logo="http://logott.firstcloud.me/logo/15257.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| FRANCE 4 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726442.ts
+#EXTINF:-1 tvg-id="France5.fr" tvg-name="|FR| FRANCE 5 SD" tvg-logo="http://logott.firstcloud.me/logo/9542.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| FRANCE 5 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726443.ts
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="|FR| M6 SD" tvg-logo="http://logott.firstcloud.me/logo/2852.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| M6 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/553597.ts
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="|FR| W9 SD" tvg-logo="http://logott.firstcloud.me/logo/9544.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| W9 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705964.ts
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="|FR| 6TER SD" tvg-logo="http://logott.firstcloud.me/logo/5161.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| 6TER SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705963.ts
+#EXTINF:-1 tvg-id="TMC.fr" tvg-name="|FR| TMC SD" tvg-logo="http://logott.firstcloud.me/logo/5157.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TMC SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705965.ts
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="|FR| TFX SD" tvg-logo="http://logott.firstcloud.me/logo/5158.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TFX SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705966.ts
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="|FR| TF1 SERIES FILMS SD" tvg-logo="http://logott.firstcloud.me/logo/10706.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TF1 SERIES FILMS SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705968.ts
+#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="|FR| COMEDIE+ SD" tvg-logo="http://logott.firstcloud.me/logo/5150.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| COMEDIE+ SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711116.ts
+#EXTINF:-1 tvg-id="RTL9.fr" tvg-name="|FR| RTL9 SD" tvg-logo="http://logott.firstcloud.me/logo/1209.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| RTL9 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711121.ts
+#EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="|FR| PARIS PREMIERE SD" tvg-logo="http://logott.firstcloud.me/logo/5154.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| PARIS PREMIERE SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726452.ts
+#EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="|FR| RMC STORY SD" tvg-logo="http://logott.firstcloud.me/logo/10693.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| RMC STORY SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711114.ts
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-name="|FR| RMC LIFE" tvg-logo="http://logott.firstcloud.me/logo/38676.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| RMC LIFE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/767996.ts
+#EXTINF:-1 tvg-id="Action.fr" tvg-name="|FR| ACTION SD" tvg-logo="http://logott.firstcloud.me/logo/7975.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| ACTION SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711115.ts
+#EXTINF:-1 tvg-id="TCM.fr" tvg-name="|FR| TCM CINEMA SD" tvg-logo="http://logott.firstcloud.me/logo/9382.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TCM CINEMA SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768171.ts
+#EXTINF:-1 tvg-id="SciFi.fr" tvg-name="|FR| SYFY SD" tvg-logo="http://logott.firstcloud.me/logo/5152.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| SYFY SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711118.ts
+#EXTINF:-1 tvg-id="Warnertv.fr" tvg-name="|FR| WARNER TV SD" tvg-logo="http://logott.firstcloud.me/logo/21896.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| WARNER TV SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726448.ts
+#EXTINF:-1 tvg-id="PolarPlus.fr" tvg-name="|FR| POLAR+ SD" tvg-logo="http://logott.firstcloud.me/logo/21894.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| POLAR+ SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726449.ts
+#EXTINF:-1 tvg-id="SerieClub.fr" tvg-name="|FR| SERIE CLUB SD" tvg-logo="http://logott.firstcloud.me/logo/24295.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| SERIE CLUB SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726451.ts
+#EXTINF:-1 tvg-id="13Rue.fr" tvg-name="|FR| 13EME RUE SD" tvg-logo="http://logott.firstcloud.me/logo/5151.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| 13EME RUE SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711117.ts
+#EXTINF:-1 tvg-id="TVBreizh.fr" tvg-name="|FR| TV BREIZH SD" tvg-logo="http://logott.firstcloud.me/logo/8256.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TV BREIZH SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726453.ts
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="|FR| AB1 SD" tvg-logo="http://logott.firstcloud.me/logo/8249.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| AB1 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768000.ts
+#EXTINF:-1 tvg-id="RTSUn.ch" tvg-name="|FR| RTS UN SD" tvg-logo="http://logott.firstcloud.me/logo/9365.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| RTS UN SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726446.ts
+#EXTINF:-1 tvg-id="RTSDeux.ch" tvg-name="|FR| RTS DEUX SD" tvg-logo="http://logott.firstcloud.me/logo/9366.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| RTS DEUX SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726447.ts
+#EXTINF:-1 tvg-id="T18.fr" tvg-name="|FR| T18 SD" tvg-logo="http://logott.firstcloud.me/logo/5155.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| T18 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705969.ts
+#EXTINF:-1 tvg-id="NOVO19.fr" tvg-name="|FR| NOVO19 SD" tvg-logo="http://logott.firstcloud.me/logo/57397.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| NOVO19 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1242677.ts
+#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-name="|FR| NOVELAS TV" tvg-logo="http://logott.firstcloud.me/logo/22308.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| NOVELAS TV
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105409.ts
+#EXTINF:-1 tvg-id="Teva.fr" tvg-name="|FR| TEVA SD" tvg-logo="http://logott.firstcloud.me/logo/8834.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TEVA SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/711120.ts
+#EXTINF:-1 tvg-id="AB3.be" tvg-name="|FR| AB3 SD" tvg-logo="http://logott.firstcloud.me/logo/3742.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| AB3 SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768003.ts
+#EXTINF:-1 tvg-id="carac1.ch" tvg-name="|FR| CARAC 1" tvg-logo="http://logott.firstcloud.me/logo/51445.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| CARAC 1
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/983969.ts
+#EXTINF:-1 tvg-id="TV5Monde.fr" tvg-name="|FR| TV5 MONDE" tvg-logo="http://logott.firstcloud.me/logo/46394.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TV5 MONDE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768072.ts
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="|FR| TV5 MONDE EUROPE" tvg-logo="http://logott.firstcloud.me/logo/55864.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| TV5 MONDE EUROPE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1164495.ts
+#EXTINF:-1 tvg-id="ARTE.fr" tvg-name="|FR| ARTE SD" tvg-logo="http://logott.firstcloud.me/logo/21863.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| ARTE SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726450.ts
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="|FR| CSTAR SD" tvg-logo="http://logott.firstcloud.me/logo/5159.png" catchup="xc" catchup-days="7" group-title="FRANCE SD",|FR| CSTAR SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/705967.ts
+#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="|FR| CANAL+ FHD" tvg-logo="http://logott.firstcloud.me/logo/1173.png" catchup="xc" catchup-days="14" group-title="CINEMA FHD",|FR| CANAL+ FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4746.ts
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="|FR| CANAL+ BOX OFFICE FHD" tvg-logo="http://logott.firstcloud.me/logo/54739.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CANAL+ BOX OFFICE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1097901.ts
+#EXTINF:-1 tvg-id="CanalPlusGrandEcran.fr" tvg-name="|FR| CANAL+ GRAND ECRAN FHD" tvg-logo="http://logott.firstcloud.me/logo/51395.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CANAL+ GRAND ECRAN FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/979455.ts
+#EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="|FR| CANAL+ CINEMA(S) FHD" tvg-logo="http://logott.firstcloud.me/logo/9686.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CANAL+ CINEMA(S) FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13259.ts
+#EXTINF:-1 tvg-id="OCS.fr" tvg-name="|FR| CINE+ OCS FHD" tvg-logo="http://logott.firstcloud.me/logo/9524.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ OCS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13097.ts
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="|FR| CINE+ FRISSON FHD" tvg-logo="http://logott.firstcloud.me/logo/9525.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ FRISSON FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13098.ts
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="|FR| CINE+ EMOTION FHD" tvg-logo="http://logott.firstcloud.me/logo/10474.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ EMOTION FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14047.ts
+#EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="|FR| CINE+ FAMILY FHD" tvg-logo="http://logott.firstcloud.me/logo/18500.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ FAMILY FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22073.ts
+#EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="|FR| CINE+ FESTIVAL FHD" tvg-logo="http://logott.firstcloud.me/logo/9526.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ FESTIVAL FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13099.ts
+#EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="|FR| CINE+ CLASSIC FHD" tvg-logo="http://logott.firstcloud.me/logo/1184.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| CINE+ CLASSIC FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4757.ts
+#EXTINF:-1 tvg-id="DriveInMovieChannel.fr" tvg-name="|FR| DRIVE IN MOVIE CHANNEL  FHD" tvg-logo="http://logott.firstcloud.me/logo/55061.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| DRIVE IN MOVIE CHANNEL  FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1104157.ts
+#EXTINF:-1 tvg-id="Eurochannel.fr" tvg-name="|FR| EUROCHANNEL FHD" tvg-logo="http://logott.firstcloud.me/logo/55379.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| EUROCHANNEL FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1118473.ts
+#EXTINF:-1 tvg-id="PlayNoel.fr" tvg-name="|FR| LA CHAINE DE NOEL FHD" tvg-logo="http://logott.firstcloud.me/logo/lachainedenoel.png" catchup="xc" catchup-days="7" group-title="CINEMA FHD",|FR| LA CHAINE DE NOEL FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/751154.ts
+#EXTINF:-1 tvg-id="Studio1.fr" tvg-name="|FR| STUDIO MOVIE 1 FHD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie1.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| STUDIO MOVIE 1 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768391.ts
+#EXTINF:-1 tvg-id="Studio2.fr" tvg-name="|FR| STUDIO MOVIE 2 FHD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie2.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| STUDIO MOVIE 2 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768389.ts
+#EXTINF:-1 tvg-id="Studio3.fr" tvg-name="|FR| STUDIO MOVIE 3 FHD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie3.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| STUDIO MOVIE 3 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768387.ts
+#EXTINF:-1 tvg-id="MarvelFHD.fr" tvg-name="|FR| DISNEY+ MARVELS FHD" tvg-logo="http://logott.firstcloud.me/logo/40525.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| DISNEY+ MARVELS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/730888.ts
+#EXTINF:-1 tvg-id="StarWarsFHD.fr" tvg-name="|FR| DISNEY+ STAR WARS FHD" tvg-logo="http://logott.firstcloud.me/logo/46676.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| DISNEY+ STAR WARS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/779242.ts
+#EXTINF:-1 tvg-id="Play1.fr" tvg-name="|FR| OCS GO CINEMA 1 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema1.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 1 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717342.ts
+#EXTINF:-1 tvg-id="Play2.fr" tvg-name="|FR| OCS GO CINEMA 2 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema2.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 2 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717343.ts
+#EXTINF:-1 tvg-id="Play3.fr" tvg-name="|FR| OCS GO CINEMA 3 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema3.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 3 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717344.ts
+#EXTINF:-1 tvg-id="Play4.fr" tvg-name="|FR| OCS GO CINEMA 4 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema4.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 4 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717345.ts
+#EXTINF:-1 tvg-id="Play5.fr" tvg-name="|FR| OCS GO CINEMA 5 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema5.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 5 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717346.ts
+#EXTINF:-1 tvg-id="Play6.fr" tvg-name="|FR| OCS GO CINEMA 6 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema6.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 6 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717347.ts
+#EXTINF:-1 tvg-id="Play7.fr" tvg-name="|FR| OCS GO CINEMA 7 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema7.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 7 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717348.ts
+#EXTINF:-1 tvg-id="Play8.fr" tvg-name="|FR| OCS GO CINEMA 8 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema8.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 8 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717349.ts
+#EXTINF:-1 tvg-id="Play9.fr" tvg-name="|FR| OCS GO CINEMA 9 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema9.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 9 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717350.ts
+#EXTINF:-1 tvg-id="Play10.fr" tvg-name="|FR| OCS GO CINEMA 10 FHD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema10.png" catchup="xc" catchup-days="1" group-title="CINEMA FHD",|FR| OCS GO CINEMA 10 FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/717351.ts
+#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="|FR| CANAL+ HD" tvg-logo="http://logott.firstcloud.me/logo/2940.png" catchup="xc" catchup-days="14" group-title="CINEMA HD",|FR| CANAL+ HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13060.ts
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="|FR| CANAL+ BOX OFFICE HD" tvg-logo="http://logott.firstcloud.me/logo/54738.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CANAL+ BOX OFFICE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1097900.ts
+#EXTINF:-1 tvg-id="CanalPlusGrandEcran.fr" tvg-name="|FR| CANAL+ GRAND ECRAN HD" tvg-logo="http://logott.firstcloud.me/logo/51394.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CANAL+ GRAND ECRAN HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/979454.ts
+#EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="|FR| CANAL+ CINEMA(S) HD" tvg-logo="http://logott.firstcloud.me/logo/1174.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CANAL+ CINEMA(S) HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8715.ts
+#EXTINF:-1 tvg-id="OCS.fr" tvg-name="|FR| CINE+ OCS HD" tvg-logo="http://logott.firstcloud.me/logo/1179.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ OCS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8719.ts
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="|FR| CINE+ FRISSON HD" tvg-logo="http://logott.firstcloud.me/logo/8220.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ FRISSON HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4753.ts
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="|FR| CINE+ EMOTION HD" tvg-logo="http://logott.firstcloud.me/logo/1181.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ EMOTION HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8720.ts
+#EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="|FR| CINE+ FAMILY HD" tvg-logo="http://logott.firstcloud.me/logo/7139.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ FAMILY HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4755.ts
+#EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="|FR| CINE+ FESTIVAL HD" tvg-logo="http://logott.firstcloud.me/logo/8254.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ FESTIVAL HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11828.ts
+#EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="|FR| CINE+ CLASSIC HD" tvg-logo="http://logott.firstcloud.me/logo/21865.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| CINE+ CLASSIC HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25438.ts
+#EXTINF:-1 tvg-id="DriveInMovieChannel.fr" tvg-name="|FR| DRIVE IN MOVIE CHANNEL  HD" tvg-logo="http://logott.firstcloud.me/logo/48666.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| DRIVE IN MOVIE CHANNEL  HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/902014.ts
+#EXTINF:-1 tvg-id="Eurochannel.fr" tvg-name="|FR| EUROCHANNEL HD" tvg-logo="http://logott.firstcloud.me/logo/55378.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| EUROCHANNEL HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1118472.ts
+#EXTINF:-1 tvg-id="PlayNoel.fr" tvg-name="|FR| LA CHAINE DE NOEL HD" tvg-logo="http://logott.firstcloud.me/logo/lachainedenoel.png" catchup="xc" catchup-days="7" group-title="CINEMA HD",|FR| LA CHAINE DE NOEL HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/751153.ts
+#EXTINF:-1 tvg-id="Studio1.fr" tvg-name="|FR| STUDIO MOVIE 1 HD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie1.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| STUDIO MOVIE 1 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768390.ts
+#EXTINF:-1 tvg-id="Studio2.fr" tvg-name="|FR| STUDIO MOVIE 2 HD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie2.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| STUDIO MOVIE 2 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768388.ts
+#EXTINF:-1 tvg-id="Studio3.fr" tvg-name="|FR| STUDIO MOVIE 3 HD" tvg-logo="http://logott.firstcloud.me/logo/studiomovie3.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| STUDIO MOVIE 3 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768386.ts
+#EXTINF:-1 tvg-id="MarvelFHD.fr" tvg-name="|FR| DISNEY+ MARVELS HD" tvg-logo="http://logott.firstcloud.me/logo/40525.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| DISNEY+ MARVELS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/730886.ts
+#EXTINF:-1 tvg-id="StarWarsFHD.fr" tvg-name="|FR| DISNEY+ STAR WARS HD" tvg-logo="http://logott.firstcloud.me/logo/46675.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| DISNEY+ STAR WARS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/779241.ts
+#EXTINF:-1 tvg-id="Play1.fr" tvg-name="|FR| OCS GO CINEMA 1 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema1.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 1 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138441.ts
+#EXTINF:-1 tvg-id="Play2.fr" tvg-name="|FR| OCS GO CINEMA 2 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema2.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 2 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138442.ts
+#EXTINF:-1 tvg-id="Play3.fr" tvg-name="|FR| OCS GO CINEMA 3 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema3.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 3 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138443.ts
+#EXTINF:-1 tvg-id="Play4.fr" tvg-name="|FR| OCS GO CINEMA 4 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema4.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 4 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138444.ts
+#EXTINF:-1 tvg-id="Play5.fr" tvg-name="|FR| OCS GO CINEMA 5 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema5.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 5 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138445.ts
+#EXTINF:-1 tvg-id="Play6.fr" tvg-name="|FR| OCS GO CINEMA 6 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema6.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 6 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138447.ts
+#EXTINF:-1 tvg-id="Play7.fr" tvg-name="|FR| OCS GO CINEMA 7 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema7.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 7 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138446.ts
+#EXTINF:-1 tvg-id="Play8.fr" tvg-name="|FR| OCS GO CINEMA 8 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema8.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 8 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138448.ts
+#EXTINF:-1 tvg-id="Play9.fr" tvg-name="|FR| OCS GO CINEMA 9 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema9.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 9 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138449.ts
+#EXTINF:-1 tvg-id="Play10.fr" tvg-name="|FR| OCS GO CINEMA 10 HD" tvg-logo="http://logip.firstcloud.me/picons/ocscinema10.png" catchup="xc" catchup-days="1" group-title="CINEMA HD",|FR| OCS GO CINEMA 10 HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138450.ts
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="|FR| CANAL+ SD" tvg-logo="http://logott.firstcloud.me/logo/9487.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CANAL+ SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/553598.ts
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="|FR| CANAL+ BOX OFFICE" tvg-logo="http://logott.firstcloud.me/logo/54737.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CANAL+ BOX OFFICE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1097899.ts
+#EXTINF:-1 tvg-id="CanalPlusGrandEcran.fr" tvg-name="|FR| CANAL+ GRAND ECRAN" tvg-logo="http://logott.firstcloud.me/logo/51393.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CANAL+ GRAND ECRAN
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/979453.ts
+#EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="|FR| CANAL+ CINEMA(S)" tvg-logo="http://logott.firstcloud.me/logo/5142.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CANAL+ CINEMA(S)
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560477.ts
+#EXTINF:-1 tvg-id="OCS.fr" tvg-name="|FR| CINE+ OCS" tvg-logo="http://logott.firstcloud.me/logo/5146.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ OCS
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560489.ts
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="|FR| CINE+ FRISSON SD" tvg-logo="http://logott.firstcloud.me/logo/1180.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ FRISSON SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560490.ts
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="|FR| CINE+ EMOTION SD" tvg-logo="http://logott.firstcloud.me/logo/5147.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ EMOTION SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560491.ts
+#EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="|FR| CINE+ FAMILY" tvg-logo="http://logott.firstcloud.me/logo/1182.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ FAMILY
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560492.ts
+#EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="|FR| CINE+ FESTIVAL" tvg-logo="http://logott.firstcloud.me/logo/8255.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ FESTIVAL
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/560493.ts
+#EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="|FR| CINE+ CLASSIC SD" tvg-logo="http://logott.firstcloud.me/logo/21865.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| CINE+ CLASSIC SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768167.ts
+#EXTINF:-1 tvg-id="DriveInMovieChannel.fr" tvg-name="|FR| DRIVE IN MOVIE CHANNEL" tvg-logo="http://logott.firstcloud.me/logo/55060.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| DRIVE IN MOVIE CHANNEL
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1104156.ts
+#EXTINF:-1 tvg-id="Eurochannel.fr" tvg-name="|FR| EUROCHANNEL SD" tvg-logo="http://logott.firstcloud.me/logo/55377.png" catchup="xc" catchup-days="7" group-title="CINEMA SD",|FR| EUROCHANNEL SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1118471.ts
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="|FR| CANAL+ DOCS FHD" tvg-logo="http://logott.firstcloud.me/logo/49100.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| CANAL+ DOCS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/951129.ts
+#EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-name="|FR| PLANETE+ FHD" tvg-logo="http://logott.firstcloud.me/logo/10478.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| PLANETE+ FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14051.ts
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="|FR| PLANETE+ CRIME FHD" tvg-logo="http://logott.firstcloud.me/logo/9521.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| PLANETE+ CRIME FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13094.ts
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-name="|FR| PLANETE+ AVENTURE FHD" tvg-logo="http://logott.firstcloud.me/logo/9522.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| PLANETE+ AVENTURE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13095.ts
+#EXTINF:-1 tvg-id="NatGeo.fr" tvg-name="|FR| NATIONAL GEO FHD" tvg-logo="http://logott.firstcloud.me/logo/10786.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| NATIONAL GEO FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14359.ts
+#EXTINF:-1 tvg-id="NatGeoWildHD.fr" tvg-name="|FR| NATIONAL GEO WILD FHD" tvg-logo="http://logott.firstcloud.me/logo/10708.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| NATIONAL GEO WILD FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14281.ts
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="|FR| DISCOVERY CHANNEL FHD" tvg-logo="http://logott.firstcloud.me/logo/10784.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| DISCOVERY CHANNEL FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14357.ts
+#EXTINF:-1 tvg-id="TLC.fr" tvg-name="|FR| TLC FHD" tvg-logo="http://logott.firstcloud.me/logo/43651.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| TLC FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14358.ts
+#EXTINF:-1 tvg-id="DiscoveryID.fr" tvg-name="|FR| DISCOVERY ID FHD" tvg-logo="http://logott.firstcloud.me/logo/23318.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| DISCOVERY ID FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/26891.ts
+#EXTINF:-1 tvg-id="RMCdecouverte.fr" tvg-name="|FR| RMC DECOUVERTE FHD" tvg-logo="http://logott.firstcloud.me/logo/1243.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| RMC DECOUVERTE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4816.ts
+#EXTINF:-1 tvg-id="Museum.fr" tvg-name="|FR| MUSEUM FHD" tvg-logo="http://logott.firstcloud.me/logo/18444.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| MUSEUM FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22017.ts
+#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-name="|FR| USHUAIA TV FHD" tvg-logo="http://logott.firstcloud.me/logo/10479.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| USHUAIA TV FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14052.ts
+#EXTINF:-1 tvg-id="Histoire.fr" tvg-name="|FR| HISTOIRE FHD" tvg-logo="http://logott.firstcloud.me/logo/18446.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| HISTOIRE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22019.ts
+#EXTINF:-1 tvg-id="TouteHistoire.fr" tvg-name="|FR| TOUTE L'HISTOIRE FHD" tvg-logo="http://logott.firstcloud.me/logo/22322.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| TOUTE L'HISTOIRE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25895.ts
+#EXTINF:-1 tvg-id="Seasons.fr" tvg-name="|FR| SEASONS FHD" tvg-logo="http://logott.firstcloud.me/logo/10709.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| SEASONS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14282.ts
+#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-name="|FR| CHASSE ET PECHE FHD" tvg-logo="http://logott.firstcloud.me/logo/22323.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| CHASSE ET PECHE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25896.ts
+#EXTINF:-1 tvg-id="ScienceEtVie.fr" tvg-name="|FR| SCIENCE & VIE FHD" tvg-logo="http://logott.firstcloud.me/logo/9331.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| SCIENCE & VIE FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12904.ts
+#EXTINF:-1 tvg-id="CrimeDistrict.fr" tvg-name="|FR| CRIME DISTRICT FHD" tvg-logo="http://logott.firstcloud.me/logo/18498.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| CRIME DISTRICT FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22071.ts
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-name="|FR| ANIMAUX FHD" tvg-logo="http://logott.firstcloud.me/logo/18483.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| ANIMAUX FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/22056.ts
+#EXTINF:-1 tvg-id="Trek.fr" tvg-name="|FR| TREK FHD" tvg-logo="http://logott.firstcloud.me/logo/9680.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| TREK FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13253.ts
+#EXTINF:-1 tvg-id="LEspritSorcier.fr" tvg-name="|FR| L'ESPRIT SORCIER FHD" tvg-logo="http://logott.firstcloud.me/logo/53288.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| L'ESPRIT SORCIER FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1035557.ts
+#EXTINF:-1 tvg-id="FranceTVDocs.fr" tvg-name="|FR| FRANCE TV DOCS FHD" tvg-logo="http://logott.firstcloud.me/logo/55591.png" group-title="DOCUMENTAIRE FHD",|FR| FRANCE TV DOCS FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1145641.ts
+#EXTINF:-1 tvg-id="epg-generic.fr" tvg-name="|FR| IMEARTH FHD" tvg-logo="http://logott.firstcloud.me/logo/55584.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE FHD",|FR| IMEARTH FHD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1144669.ts
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="|FR| CANAL+ DOCS HD" tvg-logo="http://logott.firstcloud.me/logo/49101.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| CANAL+ DOCS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/951130.ts
+#EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-name="|FR| PLANETE+ HD" tvg-logo="http://logott.firstcloud.me/logo/1228.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| PLANETE+ HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12406.ts
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="|FR| PLANETE+ CRIME HD" tvg-logo="http://logott.firstcloud.me/logo/1229.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| PLANETE+ CRIME HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8735.ts
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-name="|FR| PLANETE+ AVENTURE HD" tvg-logo="http://logott.firstcloud.me/logo/7990.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| PLANETE+ AVENTURE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4803.ts
+#EXTINF:-1 tvg-id="NatGeo.fr" tvg-name="|FR| NATIONAL GEO HD" tvg-logo="http://logott.firstcloud.me/logo/1233.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| NATIONAL GEO HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/11823.ts
+#EXTINF:-1 tvg-id="NatGeoWildHD.fr" tvg-name="|FR| NATIONAL GEO WILD HD" tvg-logo="http://logott.firstcloud.me/logo/1234.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| NATIONAL GEO WILD HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8739.ts
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="|FR| DISCOVERY CHANNEL HD" tvg-logo="http://logott.firstcloud.me/logo/5163.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| DISCOVERY CHANNEL HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12148.ts
+#EXTINF:-1 tvg-id="TLC.fr" tvg-name="|FR| TLC HD" tvg-logo="http://logott.firstcloud.me/logo/43651.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| TLC HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12199.ts
+#EXTINF:-1 tvg-id="DiscoveryID.fr" tvg-name="|FR| DISCOVERY ID HD" tvg-logo="http://logott.firstcloud.me/logo/8847.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| DISCOVERY ID HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12420.ts
+#EXTINF:-1 tvg-id="RMCdecouverte.fr" tvg-name="|FR| RMC DECOUVERTE HD" tvg-logo="http://logott.firstcloud.me/logo/10696.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| RMC DECOUVERTE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/14269.ts
+#EXTINF:-1 tvg-id="Museum.fr" tvg-name="|FR| MUSEUM HD" tvg-logo="http://logott.firstcloud.me/logo/16289.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| MUSEUM HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/19862.ts
+#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-name="|FR| USHUAIA TV HD" tvg-logo="http://logott.firstcloud.me/logo/9329.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| USHUAIA TV HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/4809.ts
+#EXTINF:-1 tvg-id="Histoire.fr" tvg-name="|FR| HISTOIRE HD" tvg-logo="http://logott.firstcloud.me/logo/1237.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| HISTOIRE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/27870.ts
+#EXTINF:-1 tvg-id="TouteHistoire.fr" tvg-name="|FR| TOUTE L'HISTOIRE HD" tvg-logo="http://logott.firstcloud.me/logo/1238.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| TOUTE L'HISTOIRE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/138402.ts
+#EXTINF:-1 tvg-id="Seasons.fr" tvg-name="|FR| SEASONS HD" tvg-logo="http://logott.firstcloud.me/logo/5168.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| SEASONS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/8741.ts
+#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-name="|FR| CHASSE ET PECHE HD" tvg-logo="http://logott.firstcloud.me/logo/24299.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| CHASSE ET PECHE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/27872.ts
+#EXTINF:-1 tvg-id="ScienceEtVie.fr" tvg-name="|FR| SCIENCE & VIE HD" tvg-logo="http://logott.firstcloud.me/logo/1241.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| SCIENCE & VIE HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/27871.ts
+#EXTINF:-1 tvg-id="CrimeDistrict.fr" tvg-name="|FR| CRIME DISTRICT HD" tvg-logo="http://logott.firstcloud.me/logo/21869.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| CRIME DISTRICT HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/25442.ts
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-name="|FR| ANIMAUX HD" tvg-logo="http://logott.firstcloud.me/logo/8832.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| ANIMAUX HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/12405.ts
+#EXTINF:-1 tvg-id="Trek.fr" tvg-name="|FR| TREK HD" tvg-logo="http://logott.firstcloud.me/logo/10346.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| TREK HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13919.ts
+#EXTINF:-1 tvg-id="LEspritSorcier.fr" tvg-name="|FR| L'ESPRIT SORCIER HD" tvg-logo="http://logott.firstcloud.me/logo/53289.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| L'ESPRIT SORCIER HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1035558.ts
+#EXTINF:-1 tvg-id="FranceTVDocs.fr" tvg-name="|FR| FRANCE TV DOCS HD" tvg-logo="http://logott.firstcloud.me/logo/55590.png" group-title="DOCUMENTAIRE HD",|FR| FRANCE TV DOCS HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1145640.ts
+#EXTINF:-1 tvg-id="epg-generic.fr" tvg-name="|FR| IMEARTH HD" tvg-logo="http://logott.firstcloud.me/logo/55583.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE HD",|FR| IMEARTH HD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1144668.ts
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="|FR| CANAL+ DOCS" tvg-logo="http://logott.firstcloud.me/logo/49102.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| CANAL+ DOCS
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/951131.ts
+#EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-name="|FR| PLANETE+ SD" tvg-logo="http://logott.firstcloud.me/logo/8833.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| PLANETE+ SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726456.ts
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="|FR| PLANETE+ CRIME" tvg-logo="http://logott.firstcloud.me/logo/5162.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| PLANETE+ CRIME
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726457.ts
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-name="|FR| PLANETE+ AVENTURE" tvg-logo="http://logott.firstcloud.me/logo/1230.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| PLANETE+ AVENTURE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726458.ts
+#EXTINF:-1 tvg-id="NatGeo.fr" tvg-name="|FR| NATIONAL GEO SD" tvg-logo="http://logott.firstcloud.me/logo/8250.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| NATIONAL GEO SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726462.ts
+#EXTINF:-1 tvg-id="NatGeoWildHD.fr" tvg-name="|FR| NATIONAL GEO WILD SD" tvg-logo="http://logott.firstcloud.me/logo/5166.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| NATIONAL GEO WILD SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726463.ts
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="|FR| DISCOVERY CHANNEL SD" tvg-logo="http://logott.firstcloud.me/logo/8575.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| DISCOVERY CHANNEL SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726460.ts
+#EXTINF:-1 tvg-id="TLC.fr" tvg-name="|FR| TLC" tvg-logo="http://logott.firstcloud.me/logo/43651.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| TLC
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726461.ts
+#EXTINF:-1 tvg-id="DiscoveryID.fr" tvg-name="|FR| DISCOVERY ID" tvg-logo="http://logott.firstcloud.me/logo/51428.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| DISCOVERY ID
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/983667.ts
+#EXTINF:-1 tvg-id="RMCdecouverte.fr" tvg-name="|FR| RMC DECOUVERTE" tvg-logo="http://logott.firstcloud.me/logo/1243.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| RMC DECOUVERTE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105413.ts
+#EXTINF:-1 tvg-id="Museum.fr" tvg-name="|FR| MUSEUM" tvg-logo="http://logott.firstcloud.me/logo/16289.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| MUSEUM
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105840.ts
+#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-name="|FR| USHUAIA TV SD" tvg-logo="http://logott.firstcloud.me/logo/1236.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| USHUAIA TV SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726464.ts
+#EXTINF:-1 tvg-id="Histoire.fr" tvg-name="|FR| HISTOIRE SD" tvg-logo="http://logott.firstcloud.me/logo/24297.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| HISTOIRE SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/726465.ts
+#EXTINF:-1 tvg-id="TouteHistoire.fr" tvg-name="|FR| TOUTE L'HISTOIRE" tvg-logo="http://logott.firstcloud.me/logo/22322.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| TOUTE L'HISTOIRE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105414.ts
+#EXTINF:-1 tvg-id="Seasons.fr" tvg-name="|FR| SEASONS" tvg-logo="http://logott.firstcloud.me/logo/5168.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| SEASONS
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1104148.ts
+#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-name="|FR| CHASSE ET PECHE" tvg-logo="http://logott.firstcloud.me/logo/22323.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| CHASSE ET PECHE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105415.ts
+#EXTINF:-1 tvg-id="ScienceEtVie.fr" tvg-name="|FR| SCIENCE & VIE" tvg-logo="http://logott.firstcloud.me/logo/9331.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| SCIENCE & VIE
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105416.ts
+#EXTINF:-1 tvg-id="CrimeDistrict.fr" tvg-name="|FR| CRIME DISTRICT SD" tvg-logo="http://logott.firstcloud.me/logo/21869.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| CRIME DISTRICT SD
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/768169.ts
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-name="|FR| ANIMAUX" tvg-logo="http://logott.firstcloud.me/logo/18483.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| ANIMAUX
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105417.ts
+#EXTINF:-1 tvg-id="Trek.fr" tvg-name="|FR| TREK" tvg-logo="http://logott.firstcloud.me/logo/9680.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| TREK
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1105418.ts
+#EXTINF:-1 tvg-id="LEspritSorcier.fr" tvg-name="|FR| L'ESPRIT SORCIER" tvg-logo="http://logott.firstcloud.me/logo/54855.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| L'ESPRIT SORCIER
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1103951.ts
+#EXTINF:-1 tvg-id="epg-generic.fr" tvg-name="|FR| IMEARTH" tvg-logo="http://logott.firstcloud.me/logo/55582.png" catchup="xc" catchup-days="7" group-title="DOCUMENTAIRE SD",|FR| IMEARTH
+http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/1144667.ts
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-name="|FR| RMC SPORT 1 HD" tvg-logo="http://logott.firstcloud.me/logo/6094.png" catchup="xc" catchup-days="14" group-title="RMC SPORT",|FR| RMC SPORT 1 HD
 http://2.900900.me/live/52QhJXDWhY3T/7DPQBu8cygyq/13815.ts
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-name="|FR| RMC SPORT 1 SD" tvg-logo="http://logott.firstcloud.me/logo/10242.png" catchup="xc" catchup-days="7" group-title="RMC SPORT",|FR| RMC SPORT 1 SD
